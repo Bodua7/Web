@@ -56,7 +56,7 @@ jobs:
           node-version: '20'
 
       - name: Setup Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           # Fix (audit đợt 3, #8): comment cũ ghi "báo cáo audit bên ngoài nói pyproject.toml yêu
           # cầu >=3.13" - đã grep TOÀN BỘ 4 phần zip nguồn: KHÔNG hề có file pyproject.toml nào
